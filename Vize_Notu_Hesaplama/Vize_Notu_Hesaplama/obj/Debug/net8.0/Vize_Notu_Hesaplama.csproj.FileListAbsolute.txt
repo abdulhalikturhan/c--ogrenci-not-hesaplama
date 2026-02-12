@@ -1,0 +1,14 @@
+C:\Users\Abdülhalik\source\repos\Vize_Notu_Hesaplama\Vize_Notu_Hesaplama\bin\Debug\net8.0\Vize_Notu_Hesaplama.exe
+C:\Users\Abdülhalik\source\repos\Vize_Notu_Hesaplama\Vize_Notu_Hesaplama\bin\Debug\net8.0\Vize_Notu_Hesaplama.deps.json
+C:\Users\Abdülhalik\source\repos\Vize_Notu_Hesaplama\Vize_Notu_Hesaplama\bin\Debug\net8.0\Vize_Notu_Hesaplama.runtimeconfig.json
+C:\Users\Abdülhalik\source\repos\Vize_Notu_Hesaplama\Vize_Notu_Hesaplama\bin\Debug\net8.0\Vize_Notu_Hesaplama.dll
+C:\Users\Abdülhalik\source\repos\Vize_Notu_Hesaplama\Vize_Notu_Hesaplama\bin\Debug\net8.0\Vize_Notu_Hesaplama.pdb
+C:\Users\Abdülhalik\source\repos\Vize_Notu_Hesaplama\Vize_Notu_Hesaplama\obj\Debug\net8.0\Vize_Notu_Hesaplama.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Abdülhalik\source\repos\Vize_Notu_Hesaplama\Vize_Notu_Hesaplama\obj\Debug\net8.0\Vize_Notu_Hesaplama.AssemblyInfoInputs.cache
+C:\Users\Abdülhalik\source\repos\Vize_Notu_Hesaplama\Vize_Notu_Hesaplama\obj\Debug\net8.0\Vize_Notu_Hesaplama.AssemblyInfo.cs
+C:\Users\Abdülhalik\source\repos\Vize_Notu_Hesaplama\Vize_Notu_Hesaplama\obj\Debug\net8.0\Vize_Notu_Hesaplama.csproj.CoreCompileInputs.cache
+C:\Users\Abdülhalik\source\repos\Vize_Notu_Hesaplama\Vize_Notu_Hesaplama\obj\Debug\net8.0\Vize_Notu_Hesaplama.dll
+C:\Users\Abdülhalik\source\repos\Vize_Notu_Hesaplama\Vize_Notu_Hesaplama\obj\Debug\net8.0\refint\Vize_Notu_Hesaplama.dll
+C:\Users\Abdülhalik\source\repos\Vize_Notu_Hesaplama\Vize_Notu_Hesaplama\obj\Debug\net8.0\Vize_Notu_Hesaplama.pdb
+C:\Users\Abdülhalik\source\repos\Vize_Notu_Hesaplama\Vize_Notu_Hesaplama\obj\Debug\net8.0\Vize_Notu_Hesaplama.genruntimeconfig.cache
+C:\Users\Abdülhalik\source\repos\Vize_Notu_Hesaplama\Vize_Notu_Hesaplama\obj\Debug\net8.0\ref\Vize_Notu_Hesaplama.dll
