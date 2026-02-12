@@ -26,6 +26,6 @@ Ortalama | Harf Notu | Durum
 3. `Start` tuşuna basarak çalıştırın.
 
 ---
-*Geliştirici: Abdülhalik Turhan*
-*Bu repoyu oluştururken yardımcı olanlar: Esad, Kadir*
+*Geliştirici: Abdülhalik Turhan* 
+*Bu repoyu oluştururken yardımcı olanlar: Esad, Kadir* 
 *Not: Bu Benim Yüklediğim ilk projemdir kusurlar olabilir kusuruma bakmayın :)*
